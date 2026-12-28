@@ -10,7 +10,7 @@
     "@entur/form": "^10.3.3",
     "@entur/grid": "^0.5.4",
     "@entur/tooltip": "^6.1.2",
-    "@entur/typography": "^3.2.2",
+    "@entur/typography": "^4.0.0",
     "maplibre-gl": "^6.23.1",
     "prettier": "^3.10.3",
     "react": "^19.2.4",
